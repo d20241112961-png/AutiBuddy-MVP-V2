@@ -23,3 +23,8 @@ Respons ditetapkan dalam JavaScript. Tool Calling disimulasikan melalui `record_
 
 ## Pengujian Minggu 11
 Uji dengan sekurang-kurangnya lima pengguna. Nilai kefahaman, kepercayaan dan penerimaan menggunakan skala 1–5 serta soalan terbuka. Simpan log ujian sebenar secara berasingan dalam Drive dengan akses sesuai; jangan terbitkan identiti kanak-kanak.
+## Pautan Live Demo
+
+AutiBuddy MVP Versi 2 boleh diakses secara dalam talian melalui GitHub Pages.
+
+[Klik di sini untuk menggunakan AutiBuddy MVP V2](https://d20241112961-png.github.io/AutiBuddy-MVP-V2/)
